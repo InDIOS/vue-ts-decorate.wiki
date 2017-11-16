@@ -1,1 +1,1 @@
-#Welcome to the vue-ts-decorate wiki!
+Welcome to the vue-ts-decorate wiki!
